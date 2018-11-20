@@ -21,13 +21,13 @@ Core Requirements (must have in version 1.0)
 * The Menu Screen will show a list of items, prices, and descriptions.
 * Each menu item will be displayed as a grouping of name, price, and description.
 * At the top of every page the company name will be shown with company logo.
-***
+
 Secondary Requirements
 ***
 * The Welcome screen can be changed by the owner at any time.
 * At the bottom of the menu page, a warning will show for consuming raw meat.
 * Menu Items can be added or removed at any time by the owner.
-***
+
 Nonfunctional Requirements
 ***
 * The application will be built using asp.net.
