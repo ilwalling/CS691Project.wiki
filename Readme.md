@@ -27,5 +27,5 @@ Core Requirements (must have in version 1.0)
 * At the top of every page the company name will be shown with company logo.
 ***
 ## Class Diagram
-
+![Class diagram](https://github.com/ilwalling/CS691Project/blob/master/ClassDiagram.png)
 
