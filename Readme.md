@@ -27,6 +27,7 @@ Secondary Requirements
 * The Welcome screen can be changed by the owner at any time.
 * At the bottom of the menu page, a warning will show for consuming raw meat.
 * Menu Items can be added or removed at any time by the owner.
+* Menu Items will be categorized by categories.
 
 Nonfunctional Requirements
 ***
